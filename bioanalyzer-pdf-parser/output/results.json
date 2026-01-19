@@ -1,0 +1,43 @@
+{
+  "pdf_path": "./examples/20251216_Bartel_Wang_QC_AC.pdf",
+  "extraction_date": "2026-01-19T17:59:09.694203",
+  "samples": [
+    {
+      "name": "Ladder",
+      "index": 0,
+      "concentration": null,
+      "concentration_unit": null,
+      "size": null,
+      "size_unit": null,
+      "rin": null,
+      "electropherogram_page": 1,
+      "metadata": {
+        "source": "regex",
+        "page": 5,
+        "bbox": [
+          42.0,
+          101.01492309570312,
+          173.01698303222656,
+          110.01492309570312
+        ]
+      }
+    }
+  ],
+  "signals": [],
+  "metadata": {
+    "num_pages": 48,
+    "dpi": 300,
+    "used_vlm": true,
+    "x_range": [
+      0,
+      10380
+    ],
+    "y_range": [
+      0,
+      100
+    ]
+  },
+  "errors": [
+    "Digitization error for Ladder: Could not extract trace curve from image"
+  ]
+}
